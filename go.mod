@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/config v1.34.2
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.2
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.119.2
-	github.com/aws/smithy-go v1.31.2
+	github.com/aws/smithy-go v1.32.0
 	github.com/chai2010/webp v1.4.0
 	github.com/gen2brain/avif v0.6.0
 	github.com/testcontainers/testcontainers-go v0.45.0
